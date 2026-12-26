@@ -28,9 +28,15 @@ python3 -m http.server 8000
 # open http://localhost:8000/
 ```
 
-## Suggest a build
+## Contributing
 
-Open an issue: [Suggest a build](https://github.com/areai51/built-with-blood/issues/new?title=Add%20a%20build%20to%20the%20directory).
+Open a pull request against `main` to add a listing:
+
+1. Add one entry to the `apps` array in `data/apps.js` with its name, category, alternatives it replaces, X post, GitHub repo, builder, type and source.
+2. Use a category `id` from the `categories` array at the top of the same file.
+3. Open the PR at [areai51/built-with-blood/pulls](https://github.com/areai51/built-with-blood/pulls).
+
+Keep descriptions factual and mark builder-reported numbers as such.
 
 ## Files
 

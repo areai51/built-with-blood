@@ -23,6 +23,7 @@
   var rewriteCount = apps.filter(function (app) { return app.type === 'Rewrite'; }).length;
 
   var state = { category: 'all', query: '' };
+  var navLinks = document.querySelectorAll('.site-nav a[data-cat]');
 
   var els = {
     search: document.getElementById('search'),
@@ -195,6 +196,13 @@
       '</article>';
   }
 
+  function syncNav() {
+    Array.prototype.forEach.call(navLinks, function (link) {
+      if (link.getAttribute('data-cat') === state.category) link.setAttribute('aria-current', 'true');
+      else link.removeAttribute('aria-current');
+    });
+  }
+
   /* ---------- Render ---------- */
 
   function render() {
@@ -249,6 +257,7 @@
       });
     }
 
+    syncNav();
     writeToUrl();
   }
 

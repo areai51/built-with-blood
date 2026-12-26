@@ -1,12 +1,9 @@
 // Curated directory data for Built with Blood.
-// Launch-thread entries come from https://x.com/mikejt4/status/2136538907219271993
-// and the builders' own announcements; additional entries come from the public
-// Built with Blood community snapshot (buildwithblood.com) as of Dec 26, 2026,
-// plus direct submissions (b-gres: https://x.com/Areai51/status/2136619104958103934).
-// Metrics are builder-reported and unverified.
+// Entries come from builders' own announcements and the public Built with Blood
+// community snapshot (buildwithblood.com) as of Dec 26, 2026, plus direct
+// submissions. Metrics are builder-reported and unverified.
 window.BLOOD_DATA = {
   "generatedAt": "2026-12-26",
-  "sourceThread": "https://x.com/mikejt4/status/2136538907219271993",
   "categories": [
     {
       "id": "ai-ml",
@@ -64,7 +61,6 @@ window.BLOOD_DATA = {
       "handle": "@TheVixhal",
       "builderUrl": "https://x.com/TheVixhal",
       "xPost": "https://x.com/TheVixhal/status/2136125415760744689",
-      "threadPost": "https://x.com/mikejt4/status/2136538911568712084",
       "repo": "https://github.com/vixhal-baraiya/microgpt-blood",
       "type": "From Scratch",
       "source": "From Scratch",
@@ -175,7 +171,6 @@ window.BLOOD_DATA = {
       "handle": "@erkamyaman_ng",
       "builderUrl": "https://x.com/erkamyaman_ng",
       "xPost": "https://x.com/erkamyaman_ng/status/2135994546345374146",
-      "threadPost": "https://x.com/mikejt4/status/2136538914173419802",
       "repo": "https://github.com/erkamyaman/blood-native",
       "type": "From Scratch",
       "source": "From Scratch",
@@ -198,7 +193,6 @@ window.BLOOD_DATA = {
       "handle": "@dwhitedesign",
       "builderUrl": "https://x.com/dwhitedesign",
       "xPost": "https://x.com/dwhitedesign/status/2135906966908162419",
-      "threadPost": "https://x.com/mikejt4/status/2136538936742936948",
       "repo": "https://github.com/danielwh2/native-kit",
       "demo": "https://dormer.dev",
       "type": "From Scratch",
@@ -266,7 +260,6 @@ window.BLOOD_DATA = {
       "handle": "@wgw_eth",
       "builderUrl": "https://x.com/wgw_eth",
       "xPost": "https://x.com/wgw_eth/status/2135840081328112065",
-      "threadPost": "https://x.com/mikejt4/status/2136538917088428371",
       "repo": "https://github.com/tunnckoCoreHQ/hyper-blood",
       "demo": "https://hyper-blood.wgw.lol",
       "type": "From Scratch",
@@ -312,7 +305,6 @@ window.BLOOD_DATA = {
       "handle": "@kernveil",
       "builderUrl": "https://x.com/kernveil",
       "xPost": "https://x.com/kernveil/status/2135651888108310578",
-      "threadPost": "https://x.com/mikejt4/status/2136538939586646287",
       "repo": "https://github.com/0xkernveil/BloodDB",
       "type": "From Scratch",
       "source": "From Scratch",
@@ -335,7 +327,6 @@ window.BLOOD_DATA = {
       "handle": "@warresnaet",
       "builderUrl": "https://x.com/warresnaet",
       "xPost": "https://x.com/warresnaet/status/2135893047757967811",
-      "threadPost": "https://x.com/mikejt4/status/2136538920011907520",
       "repo": "https://github.com/SnaetWarre/pulse",
       "type": "Rewrite",
       "source": "C (Redis)",
@@ -401,7 +392,6 @@ window.BLOOD_DATA = {
       "handle": "@nitesh_btc",
       "builderUrl": "https://x.com/nitesh_btc",
       "xPost": "https://x.com/nitesh_btc/status/2135780016721985839",
-      "threadPost": "https://x.com/mikejt4/status/2136538922536894965",
       "repo": "https://github.com/smolcars/bloody-tsc",
       "type": "Rewrite",
       "source": "TypeScript 7 (Go)",
@@ -644,7 +634,6 @@ window.BLOOD_DATA = {
       "handle": "@Joseluk",
       "builderUrl": "https://x.com/Joseluk",
       "xPost": "https://x.com/Joseluk/status/2135789297928221175",
-      "threadPost": "https://x.com/mikejt4/status/2136538926110384478",
       "repo": "https://github.com/Joseluk/bgpu",
       "type": "Rewrite",
       "source": "Rust (wgpu)",
@@ -668,7 +657,6 @@ window.BLOOD_DATA = {
       "handle": "@LukeParkerDev",
       "builderUrl": "https://x.com/LukeParkerDev",
       "xPost": "https://x.com/LukeParkerDev/status/2135937686771016183",
-      "threadPost": "https://x.com/mikejt4/status/2136538928740258087",
       "repo": "https://github.com/MarrowMC/marrow",
       "demo": "https://marrowmc.com",
       "type": "From Scratch",
@@ -847,7 +835,6 @@ window.BLOOD_DATA = {
       "handle": "@Kuqd",
       "builderUrl": "https://x.com/Kuqd",
       "xPost": "https://x.com/Kuqd/status/2135886962959458417",
-      "threadPost": "https://x.com/mikejt4/status/2136538934146720240",
       "repo": "https://github.com/cyriltovena/leech",
       "demo": "https://leech-mac.vercel.app/",
       "type": "From Scratch",
@@ -1182,8 +1169,7 @@ window.BLOOD_DATA = {
       "builder": "Justin Cichra",
       "handle": null,
       "builderUrl": "https://github.com/jrcichra",
-      "xPost": "https://x.com/mikejt4/status/2136538907219271993",
-      "threadPost": "https://x.com/mikejt4/status/2136538942367584291",
+      "xPost": null,
       "repo": "https://github.com/jrcichra/blood-os",
       "type": "From Scratch",
       "source": "From Scratch",
@@ -1206,7 +1192,6 @@ window.BLOOD_DATA = {
       "handle": "@nexxeln",
       "builderUrl": "https://x.com/nexxeln",
       "xPost": "https://x.com/nexxeln/status/2136012481235755095",
-      "threadPost": "https://x.com/mikejt4/status/2136538931567161376",
       "repo": "https://github.com/nexxeln/btorrent",
       "type": "Rewrite",
       "source": "C++ (libtorrent)",

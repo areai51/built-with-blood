@@ -19,7 +19,7 @@
   categories.forEach(function (cat) {
     categoryCounts[cat.id] = apps.filter(function (app) { return app.category === cat.id; }).length;
   });
-  var featuredCount = apps.filter(function (app) { return app.featured; }).length;
+  var demoCount = apps.filter(function (app) { return app.demo; }).length;
   var rewriteCount = apps.filter(function (app) { return app.type === 'Rewrite'; }).length;
 
   var state = { category: 'all', query: '' };
@@ -36,7 +36,7 @@
     emptyReset: document.getElementById('empty-reset'),
     statTotal: document.getElementById('stat-total'),
     statCats: document.getElementById('stat-cats'),
-    statFeatured: document.getElementById('stat-featured'),
+    statDemos: document.getElementById('stat-demos'),
     statRewrites: document.getElementById('stat-rewrites'),
     ledgerBar: document.getElementById('ledger-bar')
   };
@@ -62,7 +62,7 @@
 
   if (els.statTotal) els.statTotal.textContent = String(total);
   if (els.statCats) els.statCats.textContent = String(categories.length);
-  if (els.statFeatured) els.statFeatured.textContent = String(featuredCount);
+  if (els.statDemos) els.statDemos.textContent = String(demoCount);
   if (els.statRewrites) els.statRewrites.textContent = String(rewriteCount);
 
   if (els.ledgerBar) {
@@ -161,17 +161,14 @@
       return '<li>' + esc(alt) + '</li>';
     }).join('');
 
-    var links = [
-      '<a class="card-link" href="' + esc(app.xPost) + '" target="_blank" rel="noopener noreferrer">X post <span aria-hidden="true">→</span></a>',
-      '<a class="card-link is-repo" href="' + esc(app.repo) + '" target="_blank" rel="noopener noreferrer">GitHub repo <span aria-hidden="true">→</span></a>'
-    ];
+    var links = [];
+    if (app.xPost) {
+      links.push('<a class="card-link" href="' + esc(app.xPost) + '" target="_blank" rel="noopener noreferrer">X post <span aria-hidden="true">→</span></a>');
+    }
+    links.push('<a class="card-link is-repo" href="' + esc(app.repo) + '" target="_blank" rel="noopener noreferrer">GitHub repo <span aria-hidden="true">→</span></a>');
     if (app.demo) {
       links.push('<a class="card-link is-demo" href="' + esc(app.demo) + '" target="_blank" rel="noopener noreferrer">Demo <span aria-hidden="true">→</span></a>');
     }
-
-    var threadNote = app.threadPost
-      ? '<p class="thread-note"><a href="' + esc(app.threadPost) + '" target="_blank" rel="noopener noreferrer">Featured in @mikejt4’s Dec 25 launch thread <span aria-hidden="true">→</span></a></p>'
-      : '';
 
     return '' +
       '<article class="card" data-cat="' + esc(app.category) + '" style="--i:' + order + '">' +
@@ -191,7 +188,6 @@
         '<footer class="card-footer">' +
           '<p class="builder"><span class="builder-mark" aria-hidden="true">' + esc(initial) + '</span>' + builder + handle + '</p>' +
           '<div class="card-links">' + links.join('') + '</div>' +
-          threadNote +
         '</footer>' +
       '</article>';
   }

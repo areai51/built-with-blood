@@ -8,13 +8,12 @@ A community directory of apps, frameworks and tools written in the [Blood](https
 
 - its category and whether it is a rewrite or built from scratch
 - the mainstream apps, frameworks or engines it replaces
-- the builder's announcement post on X (plus the launch-thread post for the 12 featured picks)
+- the builder's announcement post on X (where one exists)
 - the GitHub repository (and a demo link where one exists)
 
 ## Sources
 
-- The 12 featured entries come from [@mikejt4's December 25 launch thread](https://x.com/mikejt4/status/2136538907219271993).
-- The remaining entries come from the public [Built with Blood community snapshot](https://buildwithblood.com/) (Dec 26, 2026), plus direct submissions from builders (such as [b-gres](https://x.com/Areai51/status/2136619104958103934)).
+- Entries come from builders' own announcements and GitHub repositories, the public [Built with Blood community snapshot](https://buildwithblood.com/) (Dec 26, 2026), and direct submissions from builders (such as [b-gres](https://x.com/Areai51/status/2136619104958103934)).
 - Metrics are self-reported by builders and have not been independently verified. Repository links returned HTTP 200 when checked on Dec 26, 2026.
 
 This is an unofficial directory and is not affiliated with the [Blood project](https://github.com/anomalyco/blood) or its maintainers.

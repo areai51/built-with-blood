@@ -290,16 +290,6 @@ button, input { font: inherit; }
   transform: translate(-2px, -2px);
   box-shadow: 4px 4px 0 rgba(28, 20, 18, 0.24);
 }
-.btn-ghost {
-  background: transparent;
-  color: var(--ink);
-}
-.btn-ghost:hover {
-  background: var(--card);
-  transform: translate(-2px, -2px);
-  box-shadow: 4px 4px 0 rgba(28, 20, 18, 0.18);
-}
-
 .hero-foot {
   margin: 26px 0 0;
   font-family: var(--font-mono);
@@ -945,32 +935,6 @@ button, input { font: inherit; }
 .card-link.is-repo:hover { color: var(--ink); border-color: var(--ink); }
 .card-link.is-demo { color: var(--ink-soft); }
 .card-link.is-demo:hover { color: var(--ink); border-color: var(--ink); }
-
-.thread-note {
-  display: flex;
-  align-items: flex-start;
-  gap: 6px;
-  margin: 9px 0 0;
-  font-size: 14px;
-  line-height: 1.4;
-  color: var(--ink-soft);
-}
-.thread-note::before {
-  content: "";
-  flex: none;
-  width: 6px;
-  height: 6px;
-  margin-top: 6px;
-  border-radius: 50%;
-  background: var(--blood);
-}
-.thread-note a {
-  color: var(--ink-soft);
-  text-decoration: underline;
-  text-decoration-color: var(--line-strong);
-  text-underline-offset: 2px;
-}
-.thread-note a:hover { color: var(--blood); text-decoration-color: var(--blood); }
 
 /* ---------- Empty state ---------- */
 

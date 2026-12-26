@@ -1,7 +1,8 @@
 // Curated directory data for Built with Blood.
 // Launch-thread entries come from https://x.com/mikejt4/status/2136538907219271993
 // and the builders' own announcements; additional entries come from the public
-// Built with Blood community snapshot (buildwithblood.com) as of Dec 26, 2026.
+// Built with Blood community snapshot (buildwithblood.com) as of Dec 26, 2026,
+// plus direct submissions (b-gres: https://x.com/Areai51/status/2136619104958103934).
 // Metrics are builder-reported and unverified.
 window.BLOOD_DATA = {
   "generatedAt": "2026-12-26",
@@ -855,6 +856,29 @@ window.BLOOD_DATA = {
       "note": "The Mac app is ad hoc signed and not notarized; macOS may block first launch.",
       "featured": true,
       "id": "leech"
+    },
+    {
+      "name": "b-gres",
+      "category": "desktop-productivity",
+      "tagline": "A lightweight native macOS PostgreSQL client for local development.",
+      "description": "Written in Blood for developers who just want to inspect the database on their own machine. b-gres accepts only localhost or literal 127.x.x.x hosts, browses and sorts tables, runs SQL queries and pages through results; the v0.1.0 arm64 DMG comes in under 2 MB.",
+      "alternatives": [
+        "Postico",
+        "TablePlus",
+        "Beekeeper Studio",
+        "pgAdmin"
+      ],
+      "builder": "Vinci Rufus",
+      "handle": "@Areai51",
+      "builderUrl": "https://x.com/Areai51",
+      "xPost": "https://x.com/Areai51/status/2136619104958103934",
+      "repo": "https://github.com/areai51/b-gres",
+      "type": "From Scratch",
+      "source": "From Scratch",
+      "metric": "",
+      "note": "v0.1.0 arm64 DMG on GitHub Releases; connects to localhost / 127.x.x.x only.",
+      "featured": false,
+      "id": "b-gres"
     },
     {
       "name": "bld",

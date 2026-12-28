@@ -4,7 +4,7 @@ A community directory of apps, frameworks and tools written in the [Blood](https
 
 **Live site:** https://areai51.github.io/built-with-blood/
 
-52 entries across 8 categories. Every app card lists:
+62 entries across 8 categories. Every app card lists:
 
 - its category and whether it is a rewrite or built from scratch
 - the mainstream apps, frameworks or engines it replaces

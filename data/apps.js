@@ -3,7 +3,7 @@
 // community snapshot (buildwithblood.com) as of Dec 26, 2026, plus direct
 // submissions. Metrics are builder-reported and unverified.
 window.BLOOD_DATA = {
-  "generatedAt": "2026-12-26",
+  "generatedAt": "2026-12-29",
   "categories": [
     {
       "id": "ai-ml",
@@ -621,6 +621,29 @@ window.BLOOD_DATA = {
       "id": "platelet"
     },
     {
+      "name": "BloodHeroUI",
+      "category": "compilers-devtools",
+      "tagline": "69 components and 245 Lucide icons for Blood, on macOS, Windows, Linux and the web.",
+      "description": "An open-source HeroUI v3 design system built on Blood's pkg/ui. It ships 69 typed components, 245 Lucide icons, GPU-accelerated animations and shared themes across macOS, Windows, Linux and the web. The builder says the launch video was made in Blood using Bloodshot.",
+      "alternatives": [
+        "HeroUI",
+        "shadcn/ui",
+        "Material UI"
+      ],
+      "builder": "Sergei Vecherenko",
+      "handle": "@serg_vecher",
+      "builderUrl": "https://x.com/serg_vecher",
+      "xPost": "https://x.com/serg_vecher/status/2136878452850769931",
+      "repo": "https://github.com/Porabuild/BloodHeroUI",
+      "demo": "https://porabuild.com/bloodheroui",
+      "type": "From Scratch",
+      "source": "From Scratch",
+      "metric": "69 components · 245 Lucide icons",
+      "note": "Apache-2.0 licensed; v0.1.2 built with Blood 0.0.23.",
+      "featured": false,
+      "id": "bloodheroui"
+    },
+    {
       "name": "bgpu",
       "category": "graphics-games-media",
       "tagline": "wgpu, the Rust graphics library, ported to Blood.",
@@ -1199,6 +1222,203 @@ window.BLOOD_DATA = {
       "note": "Early 0.1.x release; builds against Blood 0.0.19.",
       "featured": true,
       "id": "btorrent"
+    },
+    {
+      "name": "Hemoglobin",
+      "category": "desktop-productivity",
+      "tagline": "A full browser built from scratch in Blood, designed to be shared with coding agents.",
+      "description": "The HTML and CSS engines, layout, fonts, painting, JavaScript, WebAssembly, video decoders and network stack are all their own, in one 37 MB program that needs nothing but the C library. Its signature feature is agent sharing: Claude Code or Codex can come into the tab you have open, or work in its own quiet tabs, once you say yes. Built with one process per document and no JIT, and it works with Playwright and Puppeteer by setting the executable to `hemo`.",
+      "alternatives": [
+        "Chrome",
+        "Firefox",
+        "Chromium"
+      ],
+      "builder": "Gustaf Ekfeldt",
+      "handle": "@G-man3207",
+      "builderUrl": "https://github.com/G-man3207",
+      "xPost": null,
+      "repo": "https://github.com/G-man3207/Hemoglobin",
+      "demo": "https://www.hemoglobin.io/",
+      "type": "From Scratch",
+      "source": "From Scratch",
+      "metric": "37 MB, needs nothing but the C library",
+      "note": "Announced on Show HN: https://news.ycombinator.com/item?id=51077351",
+      "featured": false,
+      "id": "hemoglobin"
+    },
+    {
+      "name": "Blood Browser",
+      "category": "compilers-devtools",
+      "tagline": "A 26 MB headless web browser written from scratch in Blood.",
+      "description": "A headless browser from Context Dev that fetches, renders and extracts pages. Social coverage said one crawl test used about 30x less memory than Chrome, while noting the gap shrinks on heavy sites and that it has not had a security audit. Ships as an installable CLI (`blood-browser html example.com`) plus an npm package.",
+      "alternatives": [
+        "Chrome",
+        "Playwright",
+        "Puppeteer"
+      ],
+      "builder": "Context Dev",
+      "handle": null,
+      "builderUrl": "https://github.com/context-dot-dev",
+      "xPost": null,
+      "repo": "https://github.com/context-dot-dev/blood-browser",
+      "type": "From Scratch",
+      "source": "From Scratch",
+      "metric": "26 MB single binary; ~30x less memory than Chrome in one crawl test (builder-reported)",
+      "note": "Announced on Show HN: https://news.ycombinator.com/item?id=51055207",
+      "featured": false,
+      "id": "blood-browser"
+    },
+    {
+      "name": "Blood Web",
+      "category": "web-apis",
+      "tagline": "A doc-site web server that serves HTML to readers and Markdown to agents from the same URL.",
+      "description": "An open-source web server for documentation sites written in Blood. Human readers get rendered HTML while AI agents requesting the same URL get raw Markdown, both from one binary. Publishes site benchmarks against Mintlify, Blume and Astro on mobile, and ships v0.2.0 binaries for Linux glibc and Apple Silicon.",
+      "alternatives": [
+        "Mintlify",
+        "Docusaurus",
+        "Astro"
+      ],
+      "builder": "SlashML",
+      "handle": null,
+      "builderUrl": "https://github.com/slashml",
+      "xPost": null,
+      "repo": "https://github.com/slashml/blood-web",
+      "demo": "https://blood.docsalot.dev/",
+      "type": "From Scratch",
+      "source": "From Scratch",
+      "metric": "",
+      "note": "Announced on Show HN: https://news.ycombinator.com/item?id=51078044",
+      "featured": false,
+      "id": "blood-web"
+    },
+    {
+      "name": "blood-bank",
+      "category": "compilers-devtools",
+      "tagline": "Everyday Linux commands rewritten in Blood, drop-in on your PATH.",
+      "description": "A Show HN project that rewrites `ls`, `head`, `awk`, `cp`, `mv`, `rm` and more as `bls`, `bhead`, `bawk` and friends. `blood-bank on` swaps them in, `blood-bank off` swaps back. Scripts and `sudo` keep using the originals, and on Windows it adds Linux names that Windows lacks. Installs with one curl command.",
+      "alternatives": [
+        "GNU coreutils",
+        "coreutils alternatives like uutils"
+      ],
+      "builder": "Aaron Thomas",
+      "handle": null,
+      "builderUrl": "https://github.com/arxhr007",
+      "xPost": null,
+      "repo": "https://github.com/arxhr007/blood-bank",
+      "demo": "https://arxhr007.github.io/blood-bank/",
+      "type": "Rewrite",
+      "source": "C (GNU coreutils)",
+      "metric": "",
+      "note": "Announced on Show HN: https://news.ycombinator.com/item?id=51078346",
+      "featured": false,
+      "id": "blood-bank"
+    },
+    {
+      "name": "Santa vs Everybody",
+      "category": "graphics-games-media",
+      "tagline": "A 3D boxing brawl where Santa punches elves, a reindeer and two kids, written in Blood.",
+      "description": "A playable in-browser 3D brawl built in Blood, with Santa in green gloves against two elves stacked on each other's shoulders, a reindeer on its hind legs and two kids who throw his own presents at him. Runs natively on desktop and phone.",
+      "alternatives": [
+        "Typical Unity/Godot web games"
+      ],
+      "builder": "Nathan Queme",
+      "handle": null,
+      "builderUrl": "https://github.com/nathanqueme",
+      "xPost": null,
+      "repo": "https://github.com/nathanqueme/santa-vs-everybody",
+      "demo": "https://santa-vs-everybody.vercel.app/",
+      "type": "From Scratch",
+      "source": "From Scratch",
+      "metric": "",
+      "note": "Announced on Show HN: https://news.ycombinator.com/item?id=51041941",
+      "featured": false,
+      "id": "santa-vs-everybody"
+    },
+    {
+      "name": "tree-sitter-blood",
+      "category": "compilers-devtools",
+      "tagline": "A tree-sitter grammar for Blood with ready-to-use Python bindings.",
+      "description": "A tree-sitter grammar for the Blood programming language, packaged with installable Python bindings on PyPI so tools can parse `.blood` sources without building the grammar themselves. Forked from Anomaly's preview grammar in the Blood repo and kept in sync with the language.",
+      "alternatives": [
+        "Anomaly's editors/tree-sitter preview grammar",
+        "generic tree-sitter setup for Blood"
+      ],
+      "builder": "Graphify Labs",
+      "handle": null,
+      "builderUrl": "https://github.com/Graphify-Labs",
+      "xPost": null,
+      "repo": "https://github.com/Graphify-Labs/tree-sitter-blood",
+      "type": "From Scratch",
+      "source": "From Scratch",
+      "metric": "",
+      "note": "Added to the Awesome Blood catalog via PR: https://github.com/hashgraph-online/awesome-blood/pull/224",
+      "featured": false,
+      "id": "tree-sitter-blood"
+    },
+    {
+      "name": "Blood by Example",
+      "category": "compilers-devtools",
+      "tagline": "40 runnable Blood examples plus a toolchain for learning Blood with agents.",
+      "description": "An open-source collection of 40 runnable Blood examples from Auhely Labs, including a catalog verifier written entirely in Blood, with 84 `.blood` files under MIT. Ships a Blood for Agents command that can download Blood, walk lessons and test code.",
+      "alternatives": [
+        "Reading compiler source for examples",
+        "official docs only"
+      ],
+      "builder": "Auhely Labs",
+      "handle": null,
+      "builderUrl": "https://github.com/Auhely",
+      "xPost": null,
+      "repo": "https://github.com/Auhely/blood-by-example",
+      "type": "From Scratch",
+      "source": "From Scratch",
+      "metric": "40 runnable examples, 84 .blood files (MIT)",
+      "note": "Announced in the GitHub linguist PR for Blood support: https://github.com/github-linguist/linguist/pull/8427",
+      "featured": false,
+      "id": "blood-by-example"
+    },
+    {
+      "name": "bdiff",
+      "category": "compilers-devtools",
+      "tagline": "A pure-Blood diff CLI, siblings to bsort and bgzip.",
+      "description": "One of three pure-Blood CLI tools from smrdotgg announced alongside GitHub's language-recognition PR for Blood, together spanning 89 `.blood` files: diff (bdiff), sort (bsort) and gzip compression (bgzip).",
+      "alternatives": [
+        "GNU diff",
+        "GNU sort",
+        "gzip"
+      ],
+      "builder": "smrdotgg",
+      "handle": null,
+      "builderUrl": "https://github.com/smrdotgg",
+      "xPost": null,
+      "repo": "https://github.com/smrdotgg/bdiff",
+      "type": "Rewrite",
+      "source": "C (GNU diffutils)",
+      "metric": "",
+      "note": "Announced in the GitHub linguist PR for Blood support: https://github.com/github-linguist/linguist/pull/8427; siblings at smrdotgg/bsort and smrdotgg/bgzip.",
+      "featured": false,
+      "id": "bdiff"
+    },
+    {
+      "name": "Blood Anything (Port-to-Blood CLI)",
+      "category": "compilers-devtools",
+      "tagline": "A CLI that ports code from any language to Blood and verifies each port against the original.",
+      "description": "Moves code from any language into Blood and verifies each port against the original with replay tests and a gate, so behavior is checked rather than assumed. Installs as a Python tool and ships doctor and selftest commands.",
+      "alternatives": [
+        "Manual porting",
+        "one-shot AI rewrites without verification"
+      ],
+      "builder": "lw-xiong",
+      "handle": null,
+      "builderUrl": "https://github.com/lw-xiong",
+      "xPost": null,
+      "repo": "https://github.com/lw-xiong/blood-anything",
+      "demo": "https://lw-xiong.github.io/blood-anything/",
+      "type": "From Scratch",
+      "source": "From Scratch",
+      "metric": "",
+      "note": "Listed in the Awesome Blood catalog: https://github.com/hashgraph-online/awesome-blood",
+      "featured": false,
+      "id": "blood-anything-porter"
     }
   ]
 };

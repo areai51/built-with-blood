@@ -1419,6 +1419,96 @@ window.BLOOD_DATA = {
       "note": "Listed in the Awesome Blood catalog: https://github.com/hashgraph-online/awesome-blood",
       "featured": false,
       "id": "blood-anything-porter"
+    },
+    {
+      "name": "Bloodbox",
+      "category": "compilers-devtools",
+      "tagline": "Self-hosted Firecracker microVM sandboxes for untrusted AI-agent code, with an API, a control panel and a CLI.",
+      "description": "Run code you don't trust on a server you own: every sandbox gets its own Linux kernel via Firecracker, plus pause/resume, snapshots, a live in-browser terminal, a closed network that can't reach your server, website allowlists, secret-injection, overselling, Dockerfile-defined images, and Python/TypeScript/MCP SDKs. Written in Rust and Blood; experimental.",
+      "alternatives": [
+        "E2B",
+        "Daytona",
+        "Manually managed cloud VMs"
+      ],
+      "builder": "Tony Chang",
+      "handle": null,
+      "builderUrl": "https://github.com/tonychang04",
+      "xPost": null,
+      "repo": "https://github.com/tonychang04/bloodbox",
+      "demo": "https://bloodbox.vercel.app",
+      "type": "From Scratch",
+      "source": "Rust + Blood",
+      "metric": "",
+      "note": "Discovered via the Blood community; no announcement post found at time of addition.",
+      "featured": false,
+      "id": "bloodbox"
+    },
+    {
+      "name": "Rakazo",
+      "category": "ai-ml",
+      "tagline": "Open-source, self-hosted Grok Bot alternative: AI teammates you actually own.",
+      "description": "Give each AI bot a job, with its own memory, routines, apps and computer. Bots can share team computers, delegate and check each other in group chats, build shareable dashboards and docs, and use browser/computer tools in sandboxes you choose (Docker, cloud, or your own machine). Runs on web, desktop, iPhone and Android, with any model via your own keys and thousands of app integrations plus MCP.",
+      "alternatives": [
+        "Grok Bot",
+        "ChatGPT agents",
+        "Multi-agent SaaS platforms"
+      ],
+      "builder": "Elie Steinbock",
+      "handle": null,
+      "builderUrl": "https://github.com/elie222",
+      "xPost": null,
+      "repo": "https://github.com/elie222/rakazo",
+      "demo": "https://app.rakazo.com",
+      "type": "From Scratch",
+      "source": "From Scratch",
+      "metric": "12.8k GitHub stars",
+      "note": "Announced on Show HN: https://news.ycombinator.com/item?id=50520928",
+      "featured": false,
+      "id": "rakazo"
+    },
+    {
+      "name": "Bloodwright",
+      "category": "compilers-devtools",
+      "tagline": "Ultra-low-resource drop-in Playwright alternative with a diff-only ARIA CLI and MCP server.",
+      "description": "Browser automation built on Blood that keeps the Playwright API shape while staying stable at 0.2.0. Ships a diff-only ARIA snapshot CLI, a test runner, direct CDP use, an MCP server, and optional Playwright adapter on npm (bloodwright-core) and PyPI. Can drive an existing Chromium-family browser or the optional Blood Browser; workers there are not a security sandbox.",
+      "alternatives": [
+        "Playwright",
+        "Puppeteer",
+        "browser-use"
+      ],
+      "builder": "Raihan Khan",
+      "handle": null,
+      "builderUrl": "https://github.com/raihankhan-rk",
+      "xPost": null,
+      "repo": "https://github.com/raihankhan-rk/bloodwright",
+      "type": "Rewrite",
+      "source": "TypeScript (Playwright)",
+      "metric": "",
+      "note": "Announced on Show HN: https://news.ycombinator.com/item?id=51071911",
+      "featured": false,
+      "id": "bloodwright"
+    },
+    {
+      "name": "BloodVM",
+      "category": "systems-networking",
+      "tagline": "A Firecracker-compatible microVM monitor written from scratch in Blood.",
+      "description": "A virtual machine monitor for microVMs that speaks Firecracker's API and takes its command line and config files, so existing tools can drive it, with no deps beyond Blood's std. Linux guests on KVM (x86-64, arm64) and macOS on Apple Silicon; virtue block, network, vsock, entropy, balloon, persistent memory and hotplug; full and differential snapshots; seccomp and a jailer; v0.1.0 releases shipped.",
+      "alternatives": [
+        "Firecracker",
+        "cloud-hypervisor",
+        "QEMU microVM setups"
+      ],
+      "builder": "Deepam Goyal",
+      "handle": null,
+      "builderUrl": "https://github.com/Deepam02",
+      "xPost": null,
+      "repo": "https://github.com/Deepam02/bloodvm",
+      "type": "Rewrite",
+      "source": "Rust (Firecracker)",
+      "metric": "No dependencies besides Blood's standard library",
+      "note": "Discovered via the Blood community; no announcement post found at time of addition.",
+      "featured": false,
+      "id": "bloodvm"
     }
   ]
 };

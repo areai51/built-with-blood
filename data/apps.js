@@ -1509,6 +1509,28 @@ window.BLOOD_DATA = {
       "note": "Discovered via the Blood community; no announcement post found at time of addition.",
       "featured": false,
       "id": "bloodvm"
+    },
+    {
+      "name": "Transfuse",
+      "category": "desktop-productivity",
+      "tagline": "1.7 MB vs 479 MB Postman; idles at 59 MB RAM vs about 400 MB",
+      "description": "A native API client for Mac, Windows and Linux written in Blood. It sends requests, shows replies with status, time and size, saves every request as a .http file with no account, imports Postman and Bruno collections, and runs an MCP server so AI tools can use saved requests. Its own code is all Blood; requests go through the system's curl because Blood's TLS is still unaudited, and the window is drawn by Blood's ui package.",
+      "alternatives": [
+        "Postman",
+        "Insomnia",
+        "Bruno"
+      ],
+      "builder": "Sai Krishna",
+      "handle": "@_skris",
+      "builderUrl": "https://x.com/_skris",
+      "xPost": "https://x.com/_skris/status/2137915490198814955",
+      "repo": "https://github.com/s-kris/transfuse",
+      "type": "From Scratch",
+      "source": "From Scratch",
+      "metric": "1.7 MB vs 479 MB Postman · 59 MB idle vs ~400 MB (Mac, builder-reported)",
+      "note": "Mac app is unsigned; Windows and Linux builds are beta. Free for personal and small-company use, paid license for larger companies.",
+      "featured": false,
+      "id": "transfuse"
     }
   ]
 };

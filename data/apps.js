@@ -1531,6 +1531,28 @@ window.BLOOD_DATA = {
       "note": "Mac app is unsigned; Windows and Linux builds are beta. Free for personal and small-company use, paid license for larger companies.",
       "featured": false,
       "id": "transfuse"
+    },
+    {
+      "name": "Drip",
+      "category": "desktop-productivity",
+      "tagline": "Hold a key, speak, and the words are typed where the cursor is.",
+      "description": "Push-to-talk dictation for the Mac. It shows the words under the notch as you speak, leaves out filler words, learns names from your corrections and keeps a searchable history. Speech recognition runs on the Mac through the separate blood-stt program. The app is written in Blood with a small Objective-C layer for the key, the microphone and pasting.",
+      "alternatives": [
+        "Wispr Flow",
+        "Superwhisper"
+      ],
+      "builder": "kriai",
+      "handle": null,
+      "builderUrl": "https://github.com/kriai",
+      "xPost": null,
+      "repo": "https://github.com/kriai/drip",
+      "demo": "https://github.com/kriai/drip/blob/main/docs/drip-demo.mp4",
+      "type": "From Scratch",
+      "source": "From Scratch",
+      "metric": "Two local speech models to choose from, 32 MB and 335 MB",
+      "note": "Submitted by the author. Built from source for now, on Apple silicon with macOS 15 or later.",
+      "featured": false,
+      "id": "drip"
     }
   ]
 };

@@ -1531,6 +1531,27 @@ window.BLOOD_DATA = {
       "note": "Mac app is unsigned; Windows and Linux builds are beta. Free for personal and small-company use, paid license for larger companies.",
       "featured": false,
       "id": "transfuse"
+    },
+    {
+      "name": "Cadaver",
+      "category": "compilers-devtools",
+      "tagline": "Headless CAD CLI for agents that reads, edits, converts and renders DWG and DXF files.",
+      "description": "A command-line program for DWG and DXF drawings that runs with no window and no AutoCAD. It inspects, edits and converts drawings and renders them to PNG, SVG and PDF. Ported to Blood from the Rust library acadrust. Research preview for macOS and Linux, so work on copies.",
+      "alternatives": [
+        "AutoCAD (for scripted DWG and DXF work)",
+        "acadrust"
+      ],
+      "builder": "Archee Studio",
+      "handle": null,
+      "builderUrl": "https://github.com/Archee-Studio",
+      "xPost": null,
+      "repo": "https://github.com/Archee-Studio/cadaver",
+      "type": "Rewrite",
+      "source": "Rust (acadrust)",
+      "metric": "",
+      "note": "Submitted by the builder. MPL-2.0.",
+      "featured": false,
+      "id": "cadaver"
     }
   ]
 };

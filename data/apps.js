@@ -1531,6 +1531,27 @@ window.BLOOD_DATA = {
       "note": "Mac app is unsigned; Windows and Linux builds are beta. Free for personal and small-company use, paid license for larger companies.",
       "featured": false,
       "id": "transfuse"
+    },
+    {
+      "name": "Coldblood",
+      "category": "compilers-devtools",
+      "tagline": "Web pages, PDFs and Office files as Markdown, on your own machine.",
+      "description": "A command-line program and MCP server that reads web pages, PDFs and Office files and crawls websites. Its engines are Blood in WebAssembly; the program around them is TypeScript.",
+      "alternatives": [
+        "Firecrawl",
+        "MarkItDown"
+      ],
+      "builder": "0motionguy",
+      "handle": null,
+      "builderUrl": "https://github.com/0motionguy",
+      "xPost": null,
+      "repo": "https://github.com/0motionguy/coldblood",
+      "type": "From Scratch",
+      "source": "From Scratch",
+      "metric": "",
+      "note": "Some readers build on Blood Browser, bloodparse and pdfsheaf; NOTICES.md in the repository says which.",
+      "featured": false,
+      "id": "coldblood"
     }
   ]
 };
